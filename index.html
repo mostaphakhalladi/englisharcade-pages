@@ -2,61 +2,17 @@
 <html lang="fr">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <meta name="theme-color" content="#f5f7fb">
-  <meta name="description" content="Pratique l’anglais ou le français avec des lectures bilingues et des révisions espacées.">
-  <title>EnglishArcade · Lectures bilingues</title>
-  <link rel="icon" type="image/svg+xml" href="./icone.svg">
-  <link rel="stylesheet" href="./v256.css">
-  <link rel="stylesheet" href="./site.css">
-  <script defer src="./fsrs.js"></script>
-  <script defer src="./site.js"></script>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <title>EnglishArcade</title>
 </head>
 <body>
-  <a class="skip" href="#main">Aller au contenu</a>
-  <div class="shell">
-    <aside class="sidebar">
-      <a class="brand" href="#apprendre"><span class="logo">5★</span><span><strong>EnglishArcade</strong><small>Apprends à ton rythme</small></span></a>
-      <nav aria-label="Navigation principale">
-        <a class="nav-item" href="#apprendre"><svg aria-hidden="true"><use href="./icone.svg#home"></use></svg>Apprendre</a>
-        <a class="nav-item" href="#reviser"><svg aria-hidden="true"><use href="./icone.svg#review"></use></svg>Réviser</a>
-        <a class="nav-item" href="#explorer"><svg aria-hidden="true"><use href="./icone.svg#explore"></use></svg>Explorer</a>
-        <a class="nav-item" href="#progres"><svg aria-hidden="true"><use href="./icone.svg#progress"></use></svg>Progrès</a>
-        <a class="nav-item" href="#profil"><svg aria-hidden="true"><use href="./icone.svg#profile"></use></svg>Profil</a>
-      </nav>
-    </aside>
-    <main id="main" tabindex="-1">
-      <header class="top">
-        <a class="brand mobile-brand" href="#apprendre"><span class="logo">5★</span><strong>EnglishArcade</strong></a>
-        <label class="language"><span>Langue cible</span><select id="langue" aria-label="Langue cible"><option value="en">Anglais</option><option value="fr">Français</option></select></label>
-        <span class="profile-name">Invité</span>
-      </header>
-      <div id="page"><h1>EnglishArcade</h1><p role="status">Chargement des lectures…</p></div>
-      <noscript>Active JavaScript pour ouvrir les lectures et enregistrer ta progression.</noscript>
-    </main>
-  </div>
-  <template id="accueil">
-    <div class="heading"><h1 id="titre-accueil"></h1><p>Progresse à ton rythme, une scène à la fois.</p></div>
-    <div class="overview">
-      <section class="hero">
-        <div class="eyebrow">TON PARCOURS GUIDÉ</div>
-        <h2>Auto 5 STAR</h2>
-        <p>Lis une scène dans la langue que tu apprends, puis vérifie ta compréhension.</p>
-        <a class="primary" id="auto" href="#scene">Commencer à apprendre</a>
-      </section>
-      <section class="panel">
-        <h2>Mon parcours</h2>
-        <p class="value" id="compte-accueil"></p>
-        <p><small>Lectures terminées</small></p>
-        <progress id="barre-accueil" aria-label="Lectures terminées"></progress>
-        <a class="outline" href="#progres">Voir mes progrès</a>
-      </section>
-    </div>
-    <div class="section-title"><h2>À ton rythme</h2></div>
-    <div class="tile-grid tiles2">
-      <a class="tile" href="#reviser"><span class="glyph"><svg aria-hidden="true"><use href="./icone.svg#review"></use></svg></span><span><strong>Réviser</strong><small id="rappels-accueil"></small></span></a>
-      <a class="tile" href="#explorer"><span class="glyph"><svg aria-hidden="true"><use href="./icone.svg#explore"></use></svg></span><span><strong>Explorer les lectures</strong><small>Choisis une famille</small></span></a>
-    </div>
-  </template>
+  <main>
+    <h1>EnglishArcade</h1>
+    <p><a id="ouvrir" href="https://englisharcade.155-248-239-25.sslip.io/parcours/?tab=learn&amp;lang=en">Ouvrir EnglishArcade</a></p>
+  </main>
+  <script>
+    window.location.replace(document.getElementById('ouvrir').href);
+  </script>
 </body>
 </html>
