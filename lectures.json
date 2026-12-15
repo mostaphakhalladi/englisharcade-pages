@@ -1,0 +1,662 @@
+[
+  {
+    "id": "nature-1",
+    "famille": "Nature",
+    "phrases": [
+      {
+        "en": "A woodpecker lands on a dead branch.",
+        "fr": "Un pic se pose sur une branche morte."
+      },
+      {
+        "en": "It listens for insects under the bark.",
+        "fr": "Il écoute les insectes sous l’écorce."
+      },
+      {
+        "en": "A walker stays on the path to avoid disturbing the bird.",
+        "fr": "Une promeneuse reste sur le sentier pour éviter de déranger l’oiseau."
+      },
+      {
+        "en": "When the bird flies away, she writes down the time.",
+        "fr": "Quand l’oiseau s’envole, elle note l’heure."
+      }
+    ]
+  },
+  {
+    "id": "nature-2",
+    "famille": "Nature",
+    "phrases": [
+      {
+        "en": "The pond is lower after a week without rain.",
+        "fr": "Le niveau de l’étang a baissé après une semaine sans pluie."
+      },
+      {
+        "en": "Fresh tracks cross the mud near the bank.",
+        "fr": "Des traces fraîches traversent la boue près de la rive."
+      },
+      {
+        "en": "A ranger marks the edge of the water with a small stake.",
+        "fr": "Une garde du parc marque le bord de l’eau avec un petit piquet."
+      },
+      {
+        "en": "She will return next week to measure the change.",
+        "fr": "Elle reviendra la semaine prochaine pour mesurer le changement."
+      }
+    ]
+  },
+  {
+    "id": "sciences-1",
+    "famille": "Sciences",
+    "phrases": [
+      {
+        "en": "Two students use identical jars for their experiment.",
+        "fr": "Deux élèves utilisent des bocaux identiques pour leur expérience."
+      },
+      {
+        "en": "They add a spoonful of salt to only one jar.",
+        "fr": "Ils ajoutent une cuillerée de sel dans un seul bocal."
+      },
+      {
+        "en": "Both jars stay on the same shelf overnight.",
+        "fr": "Les deux bocaux restent sur la même étagère toute la nuit."
+      },
+      {
+        "en": "In the morning, the students compare what they see.",
+        "fr": "Le matin, les élèves comparent ce qu’ils voient."
+      }
+    ]
+  },
+  {
+    "id": "sciences-2",
+    "famille": "Sciences",
+    "phrases": [
+      {
+        "en": "A class measures the length of a shadow every hour.",
+        "fr": "Une classe mesure la longueur d’une ombre toutes les heures."
+      },
+      {
+        "en": "The students use the same pole for each measurement.",
+        "fr": "Les élèves utilisent le même poteau pour chaque mesure."
+      },
+      {
+        "en": "A cloud briefly hides the shadow at noon.",
+        "fr": "Un nuage masque brièvement l’ombre à midi."
+      },
+      {
+        "en": "They leave that box blank in their table.",
+        "fr": "Ils laissent cette case vide dans leur tableau."
+      }
+    ]
+  },
+  {
+    "id": "vie-1",
+    "famille": "Vie quotidienne et société",
+    "phrases": [
+      {
+        "en": "A neighbour puts a table outside on Saturday morning.",
+        "fr": "Un voisin installe une table dehors le samedi matin."
+      },
+      {
+        "en": "People leave books there and take whichever ones interest them.",
+        "fr": "Les gens y déposent des livres et prennent ceux qui les intéressent."
+      },
+      {
+        "en": "A child chooses a book about trains.",
+        "fr": "Un enfant choisit un livre sur les trains."
+      },
+      {
+        "en": "Before it rains, the neighbour brings the remaining books inside.",
+        "fr": "Avant qu’il pleuve, le voisin rentre les livres qui restent."
+      }
+    ]
+  },
+  {
+    "id": "vie-2",
+    "famille": "Vie quotidienne et société",
+    "phrases": [
+      {
+        "en": "The town library opens an hour later on Monday.",
+        "fr": "La bibliothèque municipale ouvre une heure plus tard le lundi."
+      },
+      {
+        "en": "A visitor leaves her books in the return box.",
+        "fr": "Une visiteuse dépose ses livres dans la boîte de retour."
+      },
+      {
+        "en": "She checks the new opening hours on the door.",
+        "fr": "Elle vérifie les nouvelles heures d’ouverture sur la porte."
+      },
+      {
+        "en": "She plans to come back after lunch.",
+        "fr": "Elle prévoit de revenir après le dîner."
+      }
+    ]
+  },
+  {
+    "id": "sport-1",
+    "famille": "Sport",
+    "phrases": [
+      {
+        "en": "The tennis court is still wet after the rain.",
+        "fr": "Le court de tennis est encore mouillé après la pluie."
+      },
+      {
+        "en": "The coach moves the warm-up to the gym.",
+        "fr": "L’entraîneuse déplace l’échauffement dans le gymnase."
+      },
+      {
+        "en": "The players practise their footwork indoors.",
+        "fr": "Les joueurs travaillent leurs déplacements à l’intérieur."
+      },
+      {
+        "en": "They return to the court once the surface is dry.",
+        "fr": "Ils retournent sur le court une fois la surface sèche."
+      }
+    ]
+  },
+  {
+    "id": "sport-2",
+    "famille": "Sport",
+    "phrases": [
+      {
+        "en": "The runners meet beside the park entrance.",
+        "fr": "Les coureurs se retrouvent près de l’entrée du parc."
+      },
+      {
+        "en": "They run the first kilometre together at a steady pace.",
+        "fr": "Ils courent le premier kilomètre ensemble à un rythme régulier."
+      },
+      {
+        "en": "At the fork, half the group takes the shorter route.",
+        "fr": "À la bifurcation, la moitié du groupe emprunte le parcours le plus court."
+      },
+      {
+        "en": "Everyone meets again by the fountain.",
+        "fr": "Tout le monde se retrouve ensuite près de la fontaine."
+      }
+    ]
+  },
+  {
+    "id": "commerce-1",
+    "famille": "Commerce",
+    "phrases": [
+      {
+        "en": "A customer finds a tile that matches her kitchen.",
+        "fr": "Une cliente trouve un carreau qui s’accorde avec sa cuisine."
+      },
+      {
+        "en": "The shelf label gives the price for a single tile.",
+        "fr": "L’étiquette indique le prix d’un seul carreau."
+      },
+      {
+        "en": "She asks how many tiles come in a box.",
+        "fr": "Elle demande combien de carreaux contient une boîte."
+      },
+      {
+        "en": "The clerk writes the total price on a piece of paper.",
+        "fr": "Le vendeur note le prix total sur un bout de papier."
+      }
+    ]
+  },
+  {
+    "id": "commerce-2",
+    "famille": "Commerce",
+    "phrases": [
+      {
+        "en": "A florist receives a delivery early in the morning.",
+        "fr": "Une fleuriste reçoit une livraison tôt le matin."
+      },
+      {
+        "en": "She checks the number of bunches against the order.",
+        "fr": "Elle vérifie le nombre de bouquets sur le bon de commande."
+      },
+      {
+        "en": "One bunch is missing, so she calls the supplier.",
+        "fr": "Il manque un bouquet, alors elle téléphone au fournisseur."
+      },
+      {
+        "en": "The supplier offers to bring it before noon.",
+        "fr": "Le fournisseur propose de l’apporter avant midi."
+      }
+    ]
+  },
+  {
+    "id": "ecole-1",
+    "famille": "Éducation",
+    "phrases": [
+      {
+        "en": "The teacher hands out four pictures to each group.",
+        "fr": "L’enseignante distribue quatre images à chaque groupe."
+      },
+      {
+        "en": "The students arrange the pictures to tell a story.",
+        "fr": "Les élèves placent les images dans un ordre qui raconte une histoire."
+      },
+      {
+        "en": "One student explains why the last picture belongs at the start.",
+        "fr": "Une élève explique pourquoi la dernière image devrait passer au début."
+      },
+      {
+        "en": "The class compares the different stories after the activity.",
+        "fr": "Après l’activité, la classe compare les différentes histoires."
+      }
+    ]
+  },
+  {
+    "id": "ecole-2",
+    "famille": "Éducation",
+    "phrases": [
+      {
+        "en": "The class visits the school garden on Friday.",
+        "fr": "La classe visite le jardin de l’école le vendredi."
+      },
+      {
+        "en": "Each pair of students picks one plant to observe.",
+        "fr": "Chaque binôme choisit une plante à observer."
+      },
+      {
+        "en": "They draw its leaves and write down two details.",
+        "fr": "Ils dessinent ses feuilles et notent deux détails."
+      },
+      {
+        "en": "The teacher puts their work on the classroom wall.",
+        "fr": "L’enseignant affiche leur travail sur le mur de la classe."
+      }
+    ]
+  },
+  {
+    "id": "travail-1",
+    "famille": "Travail",
+    "phrases": [
+      {
+        "en": "A new colleague needs access to the shared calendar.",
+        "fr": "Une nouvelle collègue a besoin d’accéder au calendrier partagé."
+      },
+      {
+        "en": "Her manager sends her an invitation in the morning.",
+        "fr": "Son responsable lui envoie une invitation le matin."
+      },
+      {
+        "en": "She can see the dates but is unable to edit them.",
+        "fr": "Elle voit les dates, mais elle ne peut pas les modifier."
+      },
+      {
+        "en": "The manager checks the permissions before the team meeting.",
+        "fr": "Le responsable vérifie les autorisations avant la réunion d’équipe."
+      }
+    ]
+  },
+  {
+    "id": "travail-2",
+    "famille": "Travail",
+    "phrases": [
+      {
+        "en": "The team moves its meeting to a smaller room.",
+        "fr": "L’équipe déplace sa réunion dans une salle plus petite."
+      },
+      {
+        "en": "A colleague updates the calendar and messages the guests.",
+        "fr": "Un collègue modifie le calendrier et prévient les invités."
+      },
+      {
+        "en": "One guest asks where to find the new room.",
+        "fr": "Un invité demande où se trouve la nouvelle salle."
+      },
+      {
+        "en": "The colleague sends her the floor number and the room number.",
+        "fr": "Le collègue lui envoie le numéro de l’étage et celui de la salle."
+      }
+    ]
+  },
+  {
+    "id": "tech-1",
+    "famille": "Technologie",
+    "phrases": [
+      {
+        "en": "The tablet shows a low battery warning.",
+        "fr": "La tablette affiche un avertissement de batterie faible."
+      },
+      {
+        "en": "Its owner saves the drawing before plugging it in.",
+        "fr": "Son propriétaire enregistre le dessin avant de la brancher."
+      },
+      {
+        "en": "The charging symbol appears after a few seconds.",
+        "fr": "Le symbole de charge apparaît après quelques secondes."
+      },
+      {
+        "en": "He waits until the battery reaches fifty per cent.",
+        "fr": "Il attend que la batterie atteigne cinquante pour cent."
+      }
+    ]
+  },
+  {
+    "id": "tech-2",
+    "famille": "Technologie",
+    "phrases": [
+      {
+        "en": "A tablet cannot find the wireless printer.",
+        "fr": "Une tablette ne trouve pas l’imprimante sans fil."
+      },
+      {
+        "en": "Mina checks the Wi-Fi name on both devices.",
+        "fr": "Mina vérifie le nom du réseau Wi-Fi sur les deux appareils."
+      },
+      {
+        "en": "She notices that the printer is connected to the guest network.",
+        "fr": "Elle remarque que l’imprimante est connectée au réseau des invités."
+      },
+      {
+        "en": "After switching networks, she prints one test page.",
+        "fr": "Après avoir changé de réseau, elle imprime une page de test."
+      }
+    ]
+  },
+  {
+    "id": "repas-1",
+    "famille": "Alimentation",
+    "phrases": [
+      {
+        "en": "The soup is too thick after it cools.",
+        "fr": "La soupe est trop épaisse après avoir refroidi."
+      },
+      {
+        "en": "Ana adds a little water and heats it slowly.",
+        "fr": "Ana ajoute un peu d’eau et la réchauffe à feu doux."
+      },
+      {
+        "en": "She tastes a spoonful before adding more salt.",
+        "fr": "Elle goûte une cuillerée avant de rajouter du sel."
+      },
+      {
+        "en": "She serves the soup with a slice of toast.",
+        "fr": "Elle sert la soupe avec une tranche de pain grillé."
+      }
+    ]
+  },
+  {
+    "id": "repas-2",
+    "famille": "Alimentation",
+    "phrases": [
+      {
+        "en": "Léon cuts two apples for a snack.",
+        "fr": "Léon coupe deux pommes pour la collation."
+      },
+      {
+        "en": "He adds a little lemon juice to keep the slices from browning.",
+        "fr": "Il ajoute un peu de jus de citron pour éviter que les tranches brunissent."
+      },
+      {
+        "en": "His sister fills two glasses with water.",
+        "fr": "Sa sœur remplit deux verres d’eau."
+      },
+      {
+        "en": "They take their snack to the balcony.",
+        "fr": "Ils prennent leur collation sur le balcon."
+      }
+    ]
+  },
+  {
+    "id": "arts-1",
+    "famille": "Musique et arts",
+    "phrases": [
+      {
+        "en": "The drummer arrives before the rest of the band.",
+        "fr": "Le batteur arrive avant le reste du groupe."
+      },
+      {
+        "en": "He places three chairs in a semicircle.",
+        "fr": "Il place trois chaises en demi-cercle."
+      },
+      {
+        "en": "During rehearsal, the singer asks for a slower tempo.",
+        "fr": "Pendant la répétition, la chanteuse demande un tempo plus lent."
+      },
+      {
+        "en": "The band plays the last verse again at the new speed.",
+        "fr": "Le groupe rejoue le dernier couplet au nouveau tempo."
+      }
+    ]
+  },
+  {
+    "id": "arts-2",
+    "famille": "Musique et arts",
+    "phrases": [
+      {
+        "en": "Maya makes a paper model for her stage design.",
+        "fr": "Maya fabrique une maquette en papier pour son décor de scène."
+      },
+      {
+        "en": "She puts a tall tree behind a small house.",
+        "fr": "Elle place un grand arbre derrière une petite maison."
+      },
+      {
+        "en": "The director asks her to move the tree to the left.",
+        "fr": "La metteuse en scène lui demande de déplacer l’arbre vers la gauche."
+      },
+      {
+        "en": "From that spot, the tree no longer hides the doorway.",
+        "fr": "À cet endroit, l’arbre laisse l’entrée visible."
+      }
+    ]
+  },
+  {
+    "id": "maison-1",
+    "famille": "Maison",
+    "phrases": [
+      {
+        "en": "A plant on the windowsill has dry soil.",
+        "fr": "Une plante sur le rebord de la fenêtre a la terre sèche."
+      },
+      {
+        "en": "Sam puts the pot in the sink to water it.",
+        "fr": "Sam pose le pot dans l’évier pour l’arroser."
+      },
+      {
+        "en": "He waits for the excess water to drain.",
+        "fr": "Il attend que l’excès d’eau s’écoule."
+      },
+      {
+        "en": "Then he puts the plant back in the light.",
+        "fr": "Puis il remet la plante à la lumière."
+      }
+    ]
+  },
+  {
+    "id": "maison-2",
+    "famille": "Maison",
+    "phrases": [
+      {
+        "en": "A drawer in the kitchen is difficult to open.",
+        "fr": "Un tiroir de la cuisine s’ouvre difficilement."
+      },
+      {
+        "en": "Jules notices that a wooden spoon has slipped behind it.",
+        "fr": "Jules remarque qu’une cuillère en bois a glissé derrière le tiroir."
+      },
+      {
+        "en": "He pulls the drawer out carefully and retrieves the spoon.",
+        "fr": "Il retire le tiroir avec précaution et récupère la cuillère."
+      },
+      {
+        "en": "The drawer slides easily after he puts it back.",
+        "fr": "Le tiroir coulisse facilement après qu’il l’a remis en place."
+      }
+    ]
+  },
+  {
+    "id": "voyage-1",
+    "famille": "Voyage",
+    "phrases": [
+      {
+        "en": "A passenger checks the platform number before buying coffee.",
+        "fr": "Un voyageur vérifie le numéro du quai avant d’acheter un café."
+      },
+      {
+        "en": "The departure board shows a change from platform two to platform four.",
+        "fr": "Le tableau des départs annonce un changement du quai deux au quai quatre."
+      },
+      {
+        "en": "He follows the signs to the other side of the station.",
+        "fr": "Il suit les panneaux jusqu’à l’autre côté de la gare."
+      },
+      {
+        "en": "He reaches the platform five minutes before departure.",
+        "fr": "Il arrive sur le quai cinq minutes avant le départ."
+      }
+    ]
+  },
+  {
+    "id": "voyage-2",
+    "famille": "Voyage",
+    "phrases": [
+      {
+        "en": "A traveller drops her suitcase off at the hotel before check-in.",
+        "fr": "Une voyageuse dépose sa valise à l’hôtel avant de pouvoir prendre sa chambre."
+      },
+      {
+        "en": "The receptionist puts a numbered tag on the handle.",
+        "fr": "La réceptionniste accroche une étiquette numérotée à la poignée."
+      },
+      {
+        "en": "She gives the traveller a matching ticket.",
+        "fr": "Elle remet à la voyageuse un ticket portant le même numéro."
+      },
+      {
+        "en": "The traveller keeps it in her pocket during her walk.",
+        "fr": "La voyageuse garde le ticket dans sa poche pendant sa promenade."
+      }
+    ]
+  },
+  {
+    "id": "communication-1",
+    "famille": "Communication",
+    "phrases": [
+      {
+        "en": "Nora receives a voice message while she is on the bus.",
+        "fr": "Nora reçoit un message vocal pendant qu’elle est dans l’autobus."
+      },
+      {
+        "en": "She listens to it again when she gets somewhere quiet.",
+        "fr": "Elle le réécoute quand elle arrive dans un endroit calme."
+      },
+      {
+        "en": "The speaker gives two possible times for an appointment.",
+        "fr": "La personne propose deux heures possibles pour un rendez-vous."
+      },
+      {
+        "en": "Nora texts back to choose the earlier time.",
+        "fr": "Nora répond par texto pour choisir le premier créneau."
+      }
+    ]
+  },
+  {
+    "id": "communication-2",
+    "famille": "Communication",
+    "phrases": [
+      {
+        "en": "Omar receives a reply that answers only his first question.",
+        "fr": "Omar reçoit une réponse qui traite seulement sa première question."
+      },
+      {
+        "en": "He reads his original message again.",
+        "fr": "Il relit son message initial."
+      },
+      {
+        "en": "He sends a short follow-up with the remaining question.",
+        "fr": "Il envoie un bref message de suivi avec la question qui reste."
+      },
+      {
+        "en": "His colleague replies with the missing detail.",
+        "fr": "Son collègue lui répond avec le détail manquant."
+      }
+    ]
+  },
+  {
+    "id": "actions-1",
+    "famille": "Actions et communication",
+    "phrases": [
+      {
+        "en": "A cyclist asks which street leads to the river.",
+        "fr": "Une cycliste demande quelle rue mène à la rivière."
+      },
+      {
+        "en": "A passerby points past the bakery.",
+        "fr": "Une passante lui indique la direction au-delà de la boulangerie."
+      },
+      {
+        "en": "The cyclist repeats the directions aloud.",
+        "fr": "La cycliste répète les indications à voix haute."
+      },
+      {
+        "en": "The passerby clarifies where she should turn left.",
+        "fr": "La passante précise à quel endroit elle doit tourner à gauche."
+      }
+    ]
+  },
+  {
+    "id": "actions-2",
+    "famille": "Actions et communication",
+    "phrases": [
+      {
+        "en": "A friend offers to help carry some boxes upstairs.",
+        "fr": "Un ami propose d’aider à monter des boîtes à l’étage."
+      },
+      {
+        "en": "Lina asks him to start with the smallest ones.",
+        "fr": "Lina lui demande de commencer par les plus petites."
+      },
+      {
+        "en": "He calls from the stairs to ask which door to use.",
+        "fr": "Il l’appelle depuis l’escalier pour savoir quelle porte prendre."
+      },
+      {
+        "en": "Lina opens the door across from the landing window.",
+        "fr": "Lina ouvre la porte en face de la fenêtre du palier."
+      }
+    ]
+  },
+  {
+    "id": "expressions-1",
+    "famille": "Expressions courantes",
+    "phrases": [
+      {
+        "en": "Jo asks whether the seats are already taken.",
+        "fr": "Jo demande si les places sont déjà prises."
+      },
+      {
+        "en": "The usher says they are available on a first-come, first-served basis.",
+        "fr": "L’ouvreuse répond que les places sont attribuées selon le principe du premier arrivé, premier servi."
+      },
+      {
+        "en": "Jo chooses a seat near the aisle.",
+        "fr": "Jo choisit une place près de l’allée."
+      },
+      {
+        "en": "Her friend takes the seat next to her.",
+        "fr": "Son amie prend la place à côté d’elle."
+      }
+    ]
+  },
+  {
+    "id": "expressions-2",
+    "famille": "Expressions courantes",
+    "phrases": [
+      {
+        "en": "Elsa says she will be ready in no time.",
+        "fr": "Elsa dit qu’elle sera prête en un rien de temps."
+      },
+      {
+        "en": "She puts on her coat and grabs her keys.",
+        "fr": "Elle met son manteau et prend ses clés."
+      },
+      {
+        "en": "Her brother waits by the front door.",
+        "fr": "Son frère attend près de la porte d’entrée."
+      },
+      {
+        "en": "They leave together a minute later.",
+        "fr": "Ils partent ensemble une minute plus tard."
+      }
+    ]
+  }
+]
